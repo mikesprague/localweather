@@ -52,7 +52,7 @@
     "concurrently": "10.1.0",
     "cssnano": "10.1.1",
     "cz-git": "1.14.1",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "postcss-cli": "12.0.0",
     "sass": "1.109.0",
     "stylelint": "18.2.0",
